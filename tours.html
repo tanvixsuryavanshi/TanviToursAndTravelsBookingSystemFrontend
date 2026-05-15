@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tours - Tanvi Tours & Travels</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f5f7fa;
+        }
+
+        .heading{
+            background:#1e293b;
+            color:white;
+
+            padding:30px;
+            text-align:center;
+        }
+
+        .heading h1{
+            color:#d4af37;
+        }
+
+        .tour-container{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:30px;
+
+            padding:50px;
+        }
+
+        .tour-card{
+            width:320px;
+
+            background:white;
+
+            border-radius:15px;
+
+            overflow:hidden;
+
+            box-shadow:0 4px 15px rgba(0,0,0,0.1);
+
+            transition:0.3s;
+        }
+
+        .tour-card:hover{
+            transform:translateY(-10px);
+        }
+
+        .tour-card img{
+            width:100%;
+            height:220px;
+            object-fit:cover;
+        }
+
+        .tour-content{
+            padding:20px;
+        }
+
+        .tour-content h3{
+            margin-bottom:10px;
+            color:#1e293b;
+        }
+
+        .tour-content p{
+            margin-bottom:20px;
+            color:#555;
+        }
+
+        .btn{
+            display:inline-block;
+
+            padding:12px 25px;
+
+            background:linear-gradient(135deg,#d4af37,#b8860b);
+
+            color:white;
+
+            text-decoration:none;
+
+            border-radius:8px;
+
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:linear-gradient(135deg,#e6c200,#c99700);
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <div class="heading">
+        <h1>Explore Our Tours</h1>
+    </div>
+
+    <div class="tour-container">
+
+        <div class="tour-card">
+
+            <img src="Goa-Tour-Package.webp">
+
+            <div class="tour-content">
+
+                <h3>Goa Beach Tour</h3>
+
+                <p>Enjoy beautiful beaches and nightlife in Goa.</p>
+
+                <a href="selectcar.html" class="btn">Book Tour</a>
+
+            </div>
+
+        </div>
+
+        <div class="tour-card">
+
+            <img src="1708609836manali adventures.jpg">
+
+            <div class="tour-content">
+
+                <h3>Manali Adventure</h3>
+
+                <p>Experience mountains, snow, and adventure sports.</p>
+
+                <a href="selectcar.html" class="btn">Book Tour</a>
+
+            </div>
+
+        </div>
+
+        <div class="tour-card">
+
+            <img src="kerala.jpg">
+
+            <div class="tour-content">
+
+                <h3>Kerala Trip</h3>
+
+                <p>Explore backwaters and nature beauty of Kerala.</p>
+
+                <a href="selectcar.html" class="btn">Book Tour</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

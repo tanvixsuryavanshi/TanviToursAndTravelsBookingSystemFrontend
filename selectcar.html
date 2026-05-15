@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Select Car - Tanvi Tours & Travels</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f5f7fa;
+        }
+
+        /* Heading */
+
+        .heading{
+            background:#1e293b;
+            color:white;
+            text-align:center;
+            padding:30px;
+        }
+
+        .heading h1{
+            color:#d4af37;
+            margin-bottom:10px;
+        }
+
+        /* Main Container */
+
+        .main-container{
+            padding:50px;
+        }
+
+        /* Images Flex Container */
+
+        .car-images{
+            display:flex;
+
+            justify-content:center;
+
+            align-items:baseline;
+
+            gap:30px;
+
+            flex-wrap:wrap;
+
+            margin-bottom:40px;
+        }
+
+        /* Image Box */
+
+        .image-box img{
+            object-fit:contain;
+
+            width:100%;
+
+            display:block;
+        }
+
+        /* Different Car Sizes */
+
+        .swift{
+            width:180px;
+        }
+
+        .ertiga{
+            width:240px;
+        }
+
+        .innova{
+            width:320px;
+        }
+
+        .bigvan{
+            width:420px;
+        }
+
+        /* Cards Container */
+
+        .cards-container{
+            display:flex;
+
+            justify-content:center;
+
+            gap:30px;
+
+            flex-wrap:wrap;
+        }
+
+        /* Card */
+
+        .car-card{
+            width:260px;
+
+            background:white;
+
+            padding:25px;
+
+            border-radius:15px;
+
+            text-align:center;
+
+            box-shadow:0 4px 15px rgba(0,0,0,0.1);
+
+            transition:0.3s;
+        }
+
+        .car-card:hover{
+            transform:translateY(-10px);
+        }
+
+        .car-card h2{
+            color:#1e293b;
+
+            margin-bottom:10px;
+        }
+
+        .car-card p{
+            color:#555;
+
+            margin-bottom:20px;
+
+            line-height:1.5;
+        }
+
+        /* Button */
+
+        .btn{
+            display:inline-block;
+
+            padding:12px 25px;
+
+            background:linear-gradient(135deg,#d4af37,#b8860b);
+
+            color:white;
+
+            text-decoration:none;
+
+            border-radius:8px;
+
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:linear-gradient(135deg,#e6c200,#c99700);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Heading -->
+
+    <div class="heading">
+
+        <h1>Select Your Car</h1>
+
+        <p>Choose the perfect vehicle for your journey</p>
+
+    </div>
+
+    <!-- Main -->
+
+    <div class="main-container">
+
+        <!-- Separate Image Container -->
+
+        <div class="car-images">
+
+            <div class="image-box swift">
+                <img src="swift.jpeg" alt="Swift">
+            </div>
+
+            <div class="image-box ertiga">
+                <img src="ertiga.jpeg" alt="Ertiga">
+            </div>
+
+            <div class="image-box innova">
+                <img src="innovacrysta.jpeg" alt="Innova Crysta">
+            </div>
+
+            <div class="image-box bigvan">
+                <img src="bigvan.jpeg" alt="Big Van">
+            </div>
+
+        </div>
+
+        <!-- Separate Cards Container -->
+
+        <div class="cards-container">
+
+            <!-- Swift Card -->
+
+            <div class="car-card">
+
+                <h2>Swift</h2>
+
+                <p>
+                    Small and comfortable car for short family trips 
+                    and city travel.
+                </p>
+
+                <a href="carbooked.html" class="btn">
+                    Select Car
+                </a>
+
+            </div>
+
+            <!-- Ertiga Card -->
+
+            <div class="car-card">
+
+                <h2>Ertiga</h2>
+
+                <p>
+                    Spacious and perfect for medium-size family 
+                    tours and vacations.
+                </p>
+
+                <a href="carbooked.html" class="btn">
+                    Select Car
+                </a>
+
+            </div>
+
+            <!-- Innova Card -->
+
+            <div class="car-card">
+
+                <h2>Innova Crysta</h2>
+
+                <p>
+                    Premium luxury vehicle with excellent comfort 
+                    for long journeys.
+                </p>
+
+                <a href="carbooked.html" class="btn">
+                    Select Car
+                </a>
+
+            </div>
+
+            <!-- Big Van Card -->
+
+            <div class="car-card">
+
+                <h2>Big Van</h2>
+
+                <p>
+                    Large capacity van specially designed for group 
+                    tours and travel.
+                </p>
+
+                <a href="carbooked.html" class="btn">
+                    Select Car
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
